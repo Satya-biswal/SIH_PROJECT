@@ -238,7 +238,7 @@ Team Members:
 * Anik Panja *(Lead ML Engineer)*
 * Arkadip Ghara *(ML Engineer)*
 * Siddharth Patel *(Finance Analyst & pitch deck creator)*
-* Satyabrata Biswal *(Frontend Developer)*
+* Satyabrata Biswal *(Development and ML associate)*
 
 ---
 
